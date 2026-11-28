@@ -34,7 +34,7 @@ jobs:
 
       # https://github.com/rubygems/release-gem
       - name: Release the gem
-        uses: rubygems/release-gem@v1.4.1
+        uses: rubygems/release-gem@v1.4.2
     timeout-minutes: 10
 
   create-github-release:
