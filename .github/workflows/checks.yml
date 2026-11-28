@@ -40,7 +40,7 @@ jobs:
 
       # https://github.com/ruby/setup-ruby
       - name: Setup Ruby
-        uses: ruby/setup-ruby@v1.338.0
+        uses: ruby/setup-ruby@v1.343.0
         with:
           ruby-version: ${{ matrix.ruby-version }}
           bundler-cache: true
@@ -62,7 +62,7 @@ jobs:
 
       # https://github.com/ruby/setup-ruby
       - name: Setup Ruby
-        uses: ruby/setup-ruby@v1.338.0
+        uses: ruby/setup-ruby@v1.343.0
         with:
           ruby-version: "4.0"
           bundler-cache: true
@@ -80,7 +80,7 @@ jobs:
 
       # https://github.com/ruby/setup-ruby
       - name: Setup Ruby
-        uses: ruby/setup-ruby@v1.338.0
+        uses: ruby/setup-ruby@v1.343.0
         with:
           ruby-version: "4.0"
           bundler-cache: true
@@ -102,7 +102,7 @@ jobs:
 
       # https://github.com/ruby/setup-ruby
       - name: Setup Ruby
-        uses: ruby/setup-ruby@v1.338.0
+        uses: ruby/setup-ruby@v1.343.0
         with:
           ruby-version: "4.0"
           bundler-cache: true
