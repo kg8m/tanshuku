@@ -1,6 +1,7 @@
 /.bundle/
 /.gem_rbs_collection/
 /.yardoc/
+/Gemfile.ci.lock
 /pkg/
 /spec/dummy/db/*.sqlite3
 /spec/dummy/db/*.sqlite3-*
