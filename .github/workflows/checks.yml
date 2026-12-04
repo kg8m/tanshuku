@@ -20,10 +20,11 @@ jobs:
         rails-version:
           - "~> 8.0.0"
           - "~> 8.1.0"
+        # Test only the minimum supported version and the latest one (an empty string means no constraint) so that new
+        # releases are tested without updating the matrix.
         addressable-version:
           - "~> 2.8.0"
-          - "~> 2.9.0"
-          - "~> 2.10.0"
+          - ""
     runs-on: ubuntu-latest
     env:
       # Ignore `Gemfile.lock` on CI.
@@ -35,7 +36,7 @@ jobs:
       Test --
       Ruby ${{ matrix.ruby-version }} &&
       Rails ${{ matrix.rails-version }} &&
-      Addressable ${{ matrix.addressable-version }}
+      Addressable ${{ matrix.addressable-version || 'latest' }}
     steps:
       - uses: actions/checkout@v7.0.1
 
