@@ -895,6 +895,22 @@ RSpec.describe Tanshuku::Url do
       { original: "https://google.com/?#some-hash", normalized: "https://google.com/#some-hash" },
       { original: "https://google.com?#some-hash", normalized: "https://google.com/#some-hash" },
       { original: "https://google.com/?foo=#{CGI.escape("ほげ")}##{CGI.escape("ふが")}", normalized: "https://google.com/?foo=%E3%81%BB%E3%81%92#%E3%81%B5%E3%81%8C" },
+      { original: "HTTPS://Google.COM/", normalized: "https://google.com/" },
+      { original: "https://google.com:443/", normalized: "https://google.com/" },
+      { original: "http://google.com:80/", normalized: "http://google.com/" },
+      { original: "https://google.com:8080/", normalized: "https://google.com:8080/" },
+      { original: "https://google.com/foo/./bar/../baz", normalized: "https://google.com/foo/baz" },
+      { original: "https://google.com/%7efoo/%e3%81%bb", normalized: "https://google.com/~foo/%E3%81%BB" },
+      { original: "https://google.com/ほげ?foo=ふが#ぴよ", normalized: "https://google.com/%E3%81%BB%E3%81%92?foo=%E3%81%B5%E3%81%8C#%E3%81%B4%E3%82%88" },
+      { original: "https://google.com/ｆｏｏ?ｂａｒ=ｂａｚ", normalized: "https://google.com/%EF%BD%86%EF%BD%8F%EF%BD%8F?%EF%BD%82%EF%BD%81%EF%BD%92=%EF%BD%82%EF%BD%81%EF%BD%9A" },
+      { original: "https://google.com/foo bar?baz=qux quux", normalized: "https://google.com/foo%20bar?baz=qux%20quux" },
+      { original: "https://google.com/?foo=a%20b+c", normalized: "https://google.com/?foo=a%20b%20c" },
+      { original: "https://ｇｏｏｇｌｅ.com/", normalized: "https://google.com/" },
+      { original: "https://例え.jp/", normalized: "https://xn--r8jz45g.jp/" },
+      { original: "https://例え．ｊｐ/", normalized: "https://xn--r8jz45g.jp/" },
+      { original: "https://xn--r8jz45g.jp/", normalized: "https://xn--r8jz45g.jp/" },
+      { original: "https://ÄÖ.de/", normalized: "https://xn--4ca0b.de/" },
+      { original: "https://faß.de/", normalized: "https://xn--fa-hia.de/" },
     ].each do |testcase|
       context "when url is #{testcase[:original].inspect}" do
         let(:url) { testcase[:original] }
