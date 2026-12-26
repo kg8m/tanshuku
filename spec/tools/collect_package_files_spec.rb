@@ -60,7 +60,6 @@ RSpec.describe CollectPackageFiles do
       sig/patch/pty.rbs
       sig/patch/rack.rbs
       sig/patch/rails.rbs
-      sig/patch/thor.rbs
       spec/config/locales/en_spec.rb
       spec/config/locales/ja_spec.rb
       spec/dummy/Rakefile
