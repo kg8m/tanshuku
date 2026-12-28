@@ -5,7 +5,7 @@ version: 'v0.0.3'
 workflows:
     '.github/workflows/bot-auto-merge.yml':
         - 'actions/create-github-app-token@v3.5.0'
-    '.github/workflows/checks.yml':
+    '.github/workflows/ci.yml':
         - 'actions/checkout@v7.0.1'
         - 'ruby/setup-ruby@v1.349.0'
     '.github/workflows/create-release.yml':

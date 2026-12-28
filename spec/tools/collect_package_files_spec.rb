@@ -35,7 +35,7 @@ RSpec.describe CollectPackageFiles do
       .github/release.yml
       .github/workflows/actions.lock
       .github/workflows/bot-auto-merge.yml
-      .github/workflows/checks.yml
+      .github/workflows/ci.yml
       .github/workflows/create-release.yml
       .github/workflows/dependabot-autolabeling.yml
       .github/workflows/pages.yml
