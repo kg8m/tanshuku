@@ -7,16 +7,16 @@ workflows:
         - 'actions/create-github-app-token@v3.5.0'
     '.github/workflows/ci.yml':
         - 'actions/checkout@v7.0.1'
-        - 'ruby/setup-ruby@v1.349.0'
+        - 'ruby/setup-ruby@v1.351.0'
     '.github/workflows/create-release.yml':
         - 'actions/checkout@v7.0.1'
-        - 'ruby/setup-ruby@v1.349.0'
+        - 'ruby/setup-ruby@v1.351.0'
         - 'rubygems/release-gem@v1.5.0'
     '.github/workflows/dependabot-autolabeling.yml':
         - 'actions/checkout@v7.0.1'
         - 'actions/create-github-app-token@v3.5.0'
         - 'dependabot/fetch-metadata@v3.1.0'
-        - 'ruby/setup-ruby@v1.349.0'
+        - 'ruby/setup-ruby@v1.351.0'
     '.github/workflows/pages.yml':
         - 'kachick/deploy-yard-to-pages@v1.4.0'
     '.github/workflows/update-rbs-collection.yml':
@@ -26,7 +26,7 @@ workflows:
         - 'actions/upload-artifact@v7.0.2'
         - 'juliangruber/read-file-action@v1.1.8'
         - 'peter-evans/create-pull-request@v8.1.4'
-        - 'ruby/setup-ruby@v1.349.0'
+        - 'ruby/setup-ruby@v1.351.0'
 dependencies:
     'actions/checkout@v4':
         ref: 'v4'
@@ -106,9 +106,9 @@ dependencies:
         commit: 'sha1-b3aaceaef7e0ee231b499e7b5f49c03fc1d32199'
         owner_id: 210414
         repo_id: 231208785
-    'ruby/setup-ruby@v1.349.0':
-        ref: 'v1.349.0'
-        commit: 'sha1-d04e0ade5751d863a3a446549819cebffb0a6973'
+    'ruby/setup-ruby@v1.351.0':
+        ref: 'v1.351.0'
+        commit: 'sha1-c04864c8440636611d91260c6d4f607989d5d39e'
         owner_id: 210414
         repo_id: 231208785
     'rubygems/configure-rubygems-credentials@c6ca7f4bac0e29c9bde8eeae0a0a986b27efa05f':
